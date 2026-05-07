@@ -3,7 +3,7 @@ Aplicación web interactiva para la búsqueda de pokémones. Este proyecto permi
 
 ## Tecnologías Utilizadas
   - **HTML:** Estructura semántica para la accesibilidad.
-  - **CSS:** Diseño de la páigna mediante maquetación con Flexbox
+  - **CSS:** Diseño de la páigna mediante maquetación con Flexbox.
   - **JavaScript (ES6+):**
     - Pokéapi: https://pokeapi.co/
     - Manipulación del DOM: Renderizado dinámico de cartas con pokémones y manejo de eventos.
